@@ -965,3 +965,5 @@ html,body{margin:0;background:#F1EADC}
 /* Project links use the existing card and case controls. */
 .ed a:is(.ix-row,.lg-item,.pf,.wc-card,.cs-back,.cs-next){text-decoration:none}
 .ed a.ix-row:hover{color:#F1EADC}
+/* Rows are only stacked on small screens; on desktop a constant offset keeps any number of projects inside the section. */
+@media(min-width:981px){.ix-row{top:84px!important}}

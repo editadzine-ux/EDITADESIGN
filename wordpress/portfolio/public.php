@@ -21,7 +21,7 @@ function edita_portfolio_home( $html ) {
 		$facts = array_column( $p['facts'], 'v', 'k' );
 		$ixItems[] = array_merge( $p, array(
 			'href'=>edita_project_href( $p['slug'] ), 'cls'=>'ix-row', 'accent'=>$accents[ $i % 3 ],
-			'stackTop'=>84 + 14 * $i, 'tagLine'=>$p['kind'] ?: implode( ' · ', array_slice( $p['tags'], 0, 2 ) ),
+			'stackTop'=>84 + (int) round( $i * min( 14, 168 / max( 1, count( $projects ) - 1 ) ) ), 'tagLine'=>$p['kind'] ?: implode( ' · ', array_slice( $p['tags'], 0, 2 ) ),
 			'year'=>$facts['שנה'] ?? '',
 		) );
 		$ixImgs[] = array( 'cls'=>0 === $i ? 'on' : '', 'img'=>$p['img'] );
