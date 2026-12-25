@@ -5,7 +5,7 @@ function edita_project_categories() {
 	return array( 'web'=>'אתרים', 'ux'=>'UX/UI', 'identity'=>'זהות ויזואלית', 'campaign'=>'קמפיין' );
 }
 function edita_project_images() {
-	return array( 'img'=>'תמונת שער לתיק העבודות', 'logo'=>'לוגו לשורת הלקוחות', 'full'=>'צילום מסך מלא לגלילה', 'demo'=>'תמונת הדמיה', 'shot'=>'צילום מתוך הפרויקט' );
+	return array( 'img'=>'תמונת שער לתיק העבודות', 'cover'=>'תמונת שער לנייד, לאורך (לא חובה)', 'logo'=>'לוגו לשורת הלקוחות', 'full'=>'צילום מסך מלא לגלילה', 'demo'=>'תמונת הדמיה', 'shot'=>'צילום מתוך הפרויקט' );
 }
 function edita_project_field( $key, $label, $value, $type = 'text' ) {
 	$id = 'edita-project-' . $key;

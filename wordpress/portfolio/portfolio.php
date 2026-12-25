@@ -71,11 +71,12 @@ function edita_project_model( $post, $index ) {
 	$c['name'] = $post->post_title;
 	$c['slug'] = $post->post_name;
 	$c['no'] = str_pad( (string) ( $index + 1 ), 2, '0', STR_PAD_LEFT );
-	foreach ( array( 'img','logo','shot','full','demo' ) as $key ) {
+	foreach ( array( 'img','cover','logo','shot','full','demo' ) as $key ) {
 		$c[ $key ] = edita_project_image_url( $c[ $key ] ?? '' );
 	}
 	$c['img'] = $c['img'] ?: ( $c['shot'] ?: ( $c['full'] ?: ( $c['logo'] ?: 'data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=' ) ) );
 	$c['logo'] = $c['logo'] ?: $c['img'];
+	$c['cover'] = $c['cover'] ?: $c['img'];
 	return $c;
 }
 function edita_public_projects() {
