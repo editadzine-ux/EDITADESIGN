@@ -4,6 +4,10 @@ defined( 'ABSPATH' ) || exit;
 function edita_project_categories() {
 	return array( 'web'=>'אתרים', 'ux'=>'UX/UI', 'identity'=>'זהות ויזואלית', 'campaign'=>'קמפיין' );
 }
+/** Shown on the site as a second row of filters under the websites category. */
+function edita_project_site_types() {
+	return array( 'brochure'=>'אתר תדמית', 'content'=>'אתר תוכן גדול', 'shop'=>'חנות אונליין', 'landing'=>'עמוד נחיתה', 'catalog'=>'קטלוג', 'booking'=>'אירוח והזמנות', 'multilingual'=>'רב־לשוני' );
+}
 function edita_project_images() {
 	return array( 'img'=>'תמונת שער לתיק העבודות', 'cover'=>'תמונת שער לנייד, לאורך (לא חובה)', 'logo'=>'לוגו לשורת הלקוחות', 'full'=>'צילום מסך מלא לגלילה', 'demo'=>'תמונת הדמיה', 'shot'=>'צילום מתוך הפרויקט' );
 }
@@ -39,6 +43,11 @@ function edita_project_details_box( $post ) {
 	echo '<fieldset><legend><strong>קטגוריות לסינון בתיק העבודות</strong></legend>';
 	foreach ( edita_project_categories() as $key => $label ) {
 		echo '<label style="display:inline-block;margin-inline-end:1em"><input type="checkbox" name="edita_case[cats][]" value="' . esc_attr( $key ) . '" ' . checked( in_array( $key, $c['cats'] ?? array(), true ), true, false ) . '> ' . esc_html( $label ) . '</label>';
+	}
+	echo '</fieldset>';
+	echo '<fieldset style="margin-top:1em"><legend><strong>סוג האתר, לסינון בתוך אתרים (אפשר לסמן כמה)</strong></legend>';
+	foreach ( edita_project_site_types() as $key => $label ) {
+		echo '<label style="display:inline-block;margin-inline-end:1em"><input type="checkbox" name="edita_case[types][]" value="' . esc_attr( $key ) . '" ' . checked( in_array( $key, $c['types'] ?? array(), true ), true, false ) . '> ' . esc_html( $label ) . '</label>';
 	}
 	echo '</fieldset>';
 }
@@ -80,6 +89,7 @@ add_action( 'save_post_' . EDITA_PROJECT, function ( $id ) {
 	$c['tags'] = array_values( array_filter( array_map( 'sanitize_text_field', explode( ',', $form['tags'] ?? '' ) ), 'strlen' ) );
 	$c['scope'] = array_values( array_filter( array_map( 'sanitize_text_field', preg_split( '/\R/u', $form['scope'] ?? '' ) ), 'strlen' ) );
 	$c['cats'] = array_values( array_intersect( (array) ( $form['cats'] ?? array() ), array_keys( edita_project_categories() ) ) );
+	$c['types'] = array_values( array_intersect( (array) ( $form['types'] ?? array() ), array_keys( edita_project_site_types() ) ) );
 	$c['facts'] = array();
 	foreach ( array( 'type'=>'סוג הפרויקט', 'year'=>'שנה', 'industry'=>'תחום' ) as $key => $label ) {
 		$value = sanitize_text_field( $form[ $key ] ?? '' );

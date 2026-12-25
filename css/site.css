@@ -967,3 +967,8 @@ html,body{margin:0;background:#F1EADC}
 .ed a.ix-row:hover{color:#F1EADC}
 /* Rows are only stacked on small screens; on desktop a constant offset keeps any number of projects inside the section. */
 @media(min-width:981px){.ix-row{top:84px!important}}
+.chips-sub{margin:-32px 0 44px;gap:8px;animation:subIn .35s cubic-bezier(.2,.8,.2,1) both}
+.chip.chip-sub{min-height:44px;padding:0 16px;font-size:15px}
+.chip-n{margin-inline-start:8px;font-size:12px;opacity:.6;font-variant-numeric:tabular-nums}
+@keyframes subIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.chips-sub{animation:none}}

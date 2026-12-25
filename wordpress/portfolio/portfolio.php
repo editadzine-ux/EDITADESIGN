@@ -66,7 +66,7 @@ function edita_project_image_url( $image ) {
 }
 function edita_project_model( $post, $index ) {
 	$c = (array) get_post_meta( $post->ID, EDITA_CASE_META, true );
-	$c = array_merge( array( 'client'=>'', 'kind'=>'', 'live'=>'', 'tags'=>array(), 'cats'=>array(), 'facts'=>array(),
+	$c = array_merge( array( 'client'=>'', 'kind'=>'', 'live'=>'', 'tags'=>array(), 'cats'=>array(), 'types'=>array(), 'facts'=>array(),
 		'hook'=>'', 'body1'=>'', 'challenge'=>'', 'solution'=>'', 'body2'=>'', 'scope'=>array(), 'result'=>'', 'lh'=>60 ), $c );
 	$c['name'] = $post->post_title;
 	$c['slug'] = $post->post_name;

@@ -18,6 +18,10 @@
       "web",
       "ux"
     ],
+    "types": [
+      "content",
+      "multilingual"
+    ],
     "cover": "assets/46b8eec9017f198302472b979279d235.jpg",
     "img": "assets/0df4069918198b2c2a67fc134c0f7318.jpg",
     "live": "https://salonikaheritage.com/",
@@ -68,6 +72,11 @@
       "web",
       "ux"
     ],
+    "types": [
+      "brochure",
+      "booking",
+      "multilingual"
+    ],
     "img": "assets/1e47fddcee4788eada466be1c5fb1693.jpg",
     "live": "https://gaston.co.il/home-new/",
     "facts": [
@@ -116,6 +125,9 @@
     "cats": [
       "web",
       "ux"
+    ],
+    "types": [
+      "brochure"
     ],
     "img": "assets/cc1e583841dcd9bd98b4098402c8542f.jpg",
     "live": "https://adiv.editadesign.co.il/",
@@ -167,6 +179,9 @@
       "ux",
       "web"
     ],
+    "types": [
+      "landing"
+    ],
     "img": "assets/ae485ddf4820fdc261b79f85958b6bd5.jpg",
     "live": "https://ekproperties.editadesign.co.il/ek17-investment/",
     "facts": [
@@ -216,6 +231,9 @@
       "web",
       "ux",
       "campaign"
+    ],
+    "types": [
+      "landing"
     ],
     "img": "assets/da5af90a0a099955a6c93794d033c101.jpg",
     "live": "https://oded-kravtchik.co.il/havaya/",
@@ -267,6 +285,10 @@
       "ux",
       "web"
     ],
+    "types": [
+      "brochure",
+      "booking"
+    ],
     "img": "assets/48d48d95f4e23f0ea395860d8ec45d04.jpg",
     "live": "https://lasimtarosh.co.il/",
     "facts": [
@@ -315,6 +337,9 @@
     "cats": [
       "web",
       "ux"
+    ],
+    "types": [
+      "brochure"
     ],
     "cover": "assets/e0d632564039410dfcd7105d4afeeadb.jpg",
     "img": "assets/f08aa5d6c9b6af606465c95f38d37d8b.jpg",
@@ -366,6 +391,11 @@
       "web",
       "ux"
     ],
+    "types": [
+      "brochure",
+      "booking",
+      "multilingual"
+    ],
     "img": "assets/bb01a3c9fa6514453251039aede6ed45.jpg",
     "live": "https://aldea-nir-am.co.il/",
     "facts": [
@@ -415,6 +445,10 @@
       "web",
       "ux"
     ],
+    "types": [
+      "brochure",
+      "content"
+    ],
     "img": "assets/1aca197e879c7ec4aca00bdc207cc1f1.jpg",
     "shot": "assets/8fc0d8ec10c014c5baf3d568f26eabd0.jpg",
     "live": "https://www.iocea.org.il/",
@@ -463,6 +497,10 @@
       "identity",
       "ux",
       "web"
+    ],
+    "types": [
+      "brochure",
+      "multilingual"
     ],
     "img": "assets/4af468f5f0140f18166d6ab68fd5ad49.jpg",
     "shot": "assets/ce9f0e66cd0bd90284c4d669c2a99094.jpg",
@@ -515,6 +553,9 @@
       "web",
       "ux"
     ],
+    "types": [
+      "brochure"
+    ],
     "img": "assets/21dcebc36c68963e10e6cfc5aaf43136.jpg",
     "live": "https://danasher.co.il/",
     "facts": [
@@ -559,6 +600,10 @@
     "cats": [
       "identity",
       "web"
+    ],
+    "types": [
+      "brochure",
+      "landing"
     ],
     "img": "assets/43b3e4256b29c9c5fdc4030da5bddc63.jpg",
     "facts": [
@@ -607,6 +652,10 @@
       "web",
       "ux"
     ],
+    "types": [
+      "brochure",
+      "booking"
+    ],
     "img": "assets/fcc3dd490238fb7b33e0d5806fd4de81.jpg",
     "live": "https://elyam-resort.co.il/",
     "facts": [
@@ -653,6 +702,10 @@
     "cats": [
       "web"
     ],
+    "types": [
+      "brochure",
+      "booking"
+    ],
     "img": "assets/faca2b3e9e9f1de438560a51a4700901.jpg",
     "live": "https://biktabelavan.com/",
     "facts": [
@@ -698,6 +751,9 @@
     ],
     "cats": [
       "web"
+    ],
+    "types": [
+      "shop"
     ],
     "img": "assets/b4814ac824adcbb02c41a9c9584a494a.jpg",
     "shot": "assets/5733a4cc4309058b0fce394a918ea4c1.jpg",
@@ -748,6 +804,9 @@
       "ux",
       "web"
     ],
+    "types": [
+      "brochure"
+    ],
     "img": "assets/0809ff46c38099d41134faa87e97eb0f.jpg",
     "live": "https://www.ezgo.co.il/",
     "facts": [
@@ -796,6 +855,9 @@
       "identity",
       "web",
       "campaign"
+    ],
+    "types": [
+      "brochure"
     ],
     "img": "assets/b0bf9062866728e3026106ee70933880.jpg",
     "live": "https://www.fin-place.co.il/",
@@ -846,6 +908,10 @@
       "identity",
       "web"
     ],
+    "types": [
+      "brochure",
+      "multilingual"
+    ],
     "img": "assets/0e1560fc12b770cbc49422dd9bc44b3c.jpg",
     "live": "https://unispectral.com/",
     "facts": [
@@ -893,6 +959,9 @@
     "cats": [
       "identity",
       "web"
+    ],
+    "types": [
+      "brochure"
     ],
     "img": "assets/c43cc1dc79039beb811f19048f0ddc92.jpg",
     "live": "https://drrongolan.co.il/home/",
@@ -943,6 +1012,9 @@
       "web",
       "campaign"
     ],
+    "types": [
+      "content"
+    ],
     "img": "assets/5a46a8e3b6d28b1cb26011fc63b8c71d.jpg",
     "live": "https://hatikun.org.il/",
     "facts": [
@@ -992,6 +1064,7 @@
       "ux",
       "campaign"
     ],
+    "types": [],
     "img": "assets/ebe209aeb82eaa8e6f131727478265bb.jpg",
     "live": "https://isroulette.co.il/",
     "facts": [
